@@ -1,4 +1,4 @@
-# abilito_v3
+# abilito-updated
 
 Nova versão do site do **Abilito Restaurante** (Póvoa de Santo Adrião), com a lógica dos sites de Lisboa.
 
