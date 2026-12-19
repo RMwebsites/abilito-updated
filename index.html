@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abilito Restaurante — Grelhados na brasa · Póvoa de Santo Adrião</title>
+<meta name="description" content="Restaurante de grelhados na brasa no piso superior do Mercado da Póvoa de Santo Adrião. Almoço de segunda a sábado, jantar de quinta a sábado. Reservas online.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Abilito Restaurante">
+<meta property="og:description" content="Grelhados na brasa · Piso superior do Mercado da Póvoa de Santo Adrião">
+<meta property="og:image" content="img/og.png">
+<meta name="theme-color" content="#501517">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]motion\b/.test(location.search)){document.documentElement.classList.add('m');setTimeout(()=>document.documentElement.classList.remove('m'),3000)}</script>
+<style>
+/* Self-hosted fonts (no Google CDN — GDPR) */
+@font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display-latin-ext-800-normal.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--wine:#501517;--wine-2:#661C1F;--wine-3:#3A0E10;--char:#141110;--char-2:#1F1B19;--ember:#F26A2E;--ember-2:#FF8A50;--white:#fff;--ink:#1C1012;--body:#4A3B3C;--muted:#7D6E6F;--hairline:#EDE5E5;
+--disp:"Big Shoulders",Impact,"Arial Narrow",sans-serif;--sans:"Instrument Sans",system-ui,-apple-system,sans-serif;--ease:cubic-bezier(.22,.8,.24,1);--max:1320px;--g:clamp(20px,4vw,56px)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font:400 17px/1.6 var(--sans);color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--g)}
+.disp{font-family:var(--disp);font-weight:800;text-transform:uppercase;letter-spacing:.005em;line-height:.88}
+.kick{font:700 12px/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:999px;font:700 15px/1 var(--sans);letter-spacing:.02em;transition:transform .3s var(--ease),opacity .3s var(--ease)}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.98)}
+.btn-invert{background:var(--white);color:var(--wine)}
+.btn-primary{background:var(--wine);color:var(--white)}
+.btn-line{box-shadow:inset 0 0 0 1.5px currentColor}
+.btn .arr{transition:transform .3s var(--ease)}.btn:hover .arr{transform:translateX(4px)}
+/* status bar + nav */
+.status{background:var(--char);color:#D8CCCC;font:500 13px/1 var(--sans)}
+.status .wrap{height:40px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.dot{width:9px;height:9px;border-radius:50%;background:#7D6E6F;display:inline-block;margin-right:8px;position:relative;top:-1px}
+.dot.open{background:#4BD37B;box-shadow:0 0 0 0 rgba(75,211,123,.6);animation:pulse 2.4s var(--ease) infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(75,211,123,.55)}70%,100%{box-shadow:0 0 0 8px rgba(75,211,123,0)}}
+.nav{position:sticky;top:0;z-index:40;background:var(--wine);color:var(--white);transition:transform .5s var(--ease)}
+.nav.hide{transform:translateY(-100%)}
+.nav .wrap{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.nav .logo img{height:58px;width:auto}
+.menu{display:flex;gap:30px;font:600 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.menu a{position:relative;padding:8px 0;opacity:.85;transition:opacity .25s}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ember);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.menu a:hover{opacity:1}.menu a:hover::after{transform:scaleX(1)}
+.right{display:flex;align-items:center;gap:14px}
+.lang{display:inline-flex;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3);padding:3px}
+.lang button{height:32px;min-width:40px;border-radius:999px;font:700 12px/1 var(--sans);letter-spacing:.08em;opacity:.7;transition:opacity .25s,background-color .25s}
+.lang button[aria-pressed="true"]{background:var(--white);color:var(--wine);opacity:1}
+.nav .btn{height:44px;padding:0 20px;font-size:14px}
+/* hero */
+.hero{background:var(--wine);color:var(--white);position:relative;overflow:hidden;padding:clamp(40px,5vw,72px) 0 clamp(56px,7vw,100px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center;position:relative;z-index:1}
+.hero .kick{color:var(--ember-2)}
+.hero h1{font-size:clamp(72px,10.5vw,176px);margin-top:20px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}.hero h1 .ln>span{display:inline-block}
+.hero h1 .em{color:var(--ember)}
+.hero p.sub{font-size:19px;line-height:1.55;color:#EBD9D9;max-width:520px;margin-top:26px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(20px,4vw,48px);margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16)}
+.facts dt{font:700 11px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#C9A9AA}
+.facts dd{font:800 28px/1.05 var(--disp);text-transform:uppercase;margin-top:6px}
+.photo{position:relative;--unveil-r:20px}
+.photo .frame{border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:var(--wine-3)}
+.photo .frame img{width:100%;height:112%;object-fit:cover;margin-top:-6%}
+.marks{position:absolute;left:-14%;bottom:-8%;width:78%;color:var(--ember);pointer-events:none;z-index:2;filter:drop-shadow(0 6px 18px rgba(0,0,0,.25))}
+.marks img{width:100%;height:auto}
+.tag{position:absolute;right:16px;top:16px;z-index:2;background:var(--char);color:var(--white);border-radius:999px;padding:9px 16px;font:700 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.m [data-intro],.m .marks,.m .tag{opacity:0}.m [data-intro-lines] .ln>span{transform:translateY(112%)}.m [data-unveil]{clip-path:inset(100% 0 0 0)}
+/* sections */
+section{scroll-margin-top:80px}
+.h2{font-size:clamp(52px,7vw,112px)}
+/* menu */
+.menu-sec{padding:clamp(80px,10vw,140px) 0}
+.mhead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.mhead .kick{color:var(--wine)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{height:46px;padding:0 20px;border-radius:999px;font:800 18px/1 var(--disp);letter-spacing:.04em;text-transform:uppercase;color:var(--wine);box-shadow:inset 0 0 0 1.5px var(--hairline);transition:background-color .3s var(--ease),color .3s,box-shadow .3s}
+.tabs button:hover{box-shadow:inset 0 0 0 1.5px var(--wine)}
+.tabs button[aria-selected="true"]{background:var(--wine);color:var(--white);box-shadow:none}
+.mgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,80px);margin-top:48px;align-items:start}
+.mphoto{position:sticky;top:110px;border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:var(--char)}
+.mphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .8s var(--ease),transform 1.3s var(--ease)}
+.mphoto img.on{opacity:1;transform:none}
+.mphoto .lbl{position:absolute;left:18px;bottom:16px;font:900 clamp(44px,5vw,72px)/.85 var(--disp);text-transform:uppercase;color:var(--white);text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.dish{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:24px 0;border-bottom:1.5px solid var(--hairline)}
+.dish:first-child{border-top:3px solid var(--wine)}
+.dish h3{font:800 clamp(28px,2.6vw,38px)/1 var(--disp);text-transform:uppercase;color:var(--ink);letter-spacing:.01em}
+.dish .pr{font:800 clamp(28px,2.6vw,38px)/1 var(--disp);color:var(--wine);font-variant-numeric:tabular-nums}
+.dish .pr small{font-size:.55em;margin-left:2px}
+.dish p{grid-column:1/-1;color:var(--muted);font-size:15px}
+.mnote{font-size:13px;color:var(--muted);margin-top:20px}
+/* hours */
+.hours-sec{background:var(--char);color:var(--white);padding:clamp(80px,10vw,140px) 0;position:relative;overflow:hidden}
+.hours-sec .kick{color:var(--ember-2)}
+.hgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);margin-top:48px;align-items:start}
+.services{display:grid;gap:16px}
+.svc{background:var(--char-2);border-radius:20px;padding:28px 30px;display:grid;grid-template-columns:1fr auto;gap:8px 24px;align-items:end}
+.svc .nm{font:900 clamp(48px,5vw,76px)/.85 var(--disp);text-transform:uppercase}
+.svc .tm{font:800 clamp(26px,2.4vw,34px)/1 var(--disp);color:var(--ember);text-align:right}
+.svc .dy{grid-column:1/-1;color:#BFB3B3;font-size:15px}
+.svc.now{background:var(--wine);box-shadow:inset 0 0 0 2px var(--ember)}
+.svc.now .dy::after{content:" · agora";color:var(--ember-2);font-weight:600}
+html[lang="en"] .svc.now .dy::after{content:" · now"}
+.week{width:100%;border-collapse:collapse}
+.week td{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:16px}
+.week td:first-child{font:800 22px/1 var(--disp);text-transform:uppercase;letter-spacing:.02em}
+.week td:last-child{text-align:right;color:#CFC3C3;font-variant-numeric:tabular-nums}
+.week tr.today td{color:var(--ember)}
+.week tr.today td:first-child::after{content:"  ●";font-size:12px;vertical-align:middle}
+.nowline{display:flex;align-items:center;gap:4px;font-weight:600;margin-bottom:12px}
+/* find us */
+.find{background:var(--wine);color:var(--white);padding:clamp(80px,10vw,140px) 0;position:relative;overflow:hidden}
+.find .kick{color:var(--ember-2)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);margin-top:48px;align-items:stretch}
+.steps{display:grid;gap:12px;counter-reset:s}
+.step{display:grid;grid-template-columns:76px 1fr;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.step::before{counter-increment:s;content:counter(s);font:900 72px/.8 var(--disp);color:var(--ember)}
+.step b{display:block;font:800 30px/1 var(--disp);text-transform:uppercase}
+.step span{color:#EBD9D9;font-size:15px}
+.addr{margin-top:28px;font-size:16px;color:#EBD9D9}.addr b{display:block;color:var(--white);font-weight:600;font-size:18px}
+.fbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.map{border-radius:20px;overflow:hidden;min-height:440px;position:relative;background:var(--wine-3)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.3) contrast(1.05)}
+.fish{position:absolute;right:-60px;bottom:30px;width:420px;color:rgba(255,255,255,.08);pointer-events:none}
+/* booking band */
+.book{padding:clamp(72px,9vw,120px) 0;text-align:center;position:relative;overflow:hidden}
+.book .h2{color:var(--wine)}
+.book p{color:var(--body);max-width:520px;margin:18px auto 0}
+.book .btn{margin-top:30px;height:60px;padding:0 34px;font-size:16px}
+.book .marks2{position:absolute;left:50%;top:50%;width:min(900px,90vw);transform:translate(-50%,-50%);color:rgba(80,21,23,.06);pointer-events:none;z-index:-1}
+.book{isolation:isolate}
+/* footer */
+footer{background:var(--char);color:#BFB3B3;padding:64px 0 28px;font-size:15px}
+.fgrid2{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:clamp(24px,4vw,64px);align-items:start}
+footer .logo img{height:110px;width:auto}
+footer h4{font:800 20px/1 var(--disp);text-transform:uppercase;color:var(--white);margin-bottom:12px;letter-spacing:.02em}
+footer a,footer p{display:block;padding:3px 0}footer a:hover{color:var(--white)}
+.legal{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#8F8282}
+/* booking dialog */
+dialog.booking{border:0;padding:0;border-radius:20px;width:min(560px,94vw);max-height:92vh;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+dialog.booking::backdrop{background:rgba(20,17,16,.6);backdrop-filter:blur(4px)}
+.bhead{background:var(--wine);color:var(--white);display:flex;justify-content:space-between;align-items:center;padding:16px 20px}
+.bhead b{font:800 28px/1 var(--disp);text-transform:uppercase}
+.bhead button{width:44px;height:44px;font-size:28px;line-height:1}
+dialog.booking iframe{width:100%;height:min(640px,75vh);border:0;display:block}
+dialog.booking[open]{animation:pop .35s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}}
+/* mobile bar */
+.mbar{display:none}
+.tx{transition:opacity .2s var(--ease)}.swap .tx{opacity:0!important}[data-intro].tx,[data-intro] .tx{transition:none}
+@media (max-width:1024px){.menu{display:none}.hero-grid,.mgrid,.hgrid,.fgrid{grid-template-columns:1fr}.mphoto{position:relative;top:0;aspect-ratio:16/10}.photo{max-width:560px}.marks{left:-6%}.fgrid2{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.status .loc{display:none}.nav .btn{display:none}.nav .logo img{height:48px}.facts{grid-template-columns:repeat(3,1fr);gap:14px}.facts dd{font-size:22px}.svc{grid-template-columns:1fr}.svc .tm{text-align:left}.fgrid2{grid-template-columns:1fr}
+.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;background:var(--char);border-radius:999px;box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+.mbar a,.mbar button{flex:1;height:48px;border-radius:999px;display:grid;place-items:center;font:700 14px/1 var(--sans);color:var(--white)}
+.mbar .b1{background:var(--wine)}footer{padding-bottom:100px}}
+@media (prefers-reduced-motion:reduce){html:not(.force-motion) *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="status"><div class="wrap">
+  <span><span class="dot" data-status-dot></span><span data-status class="tx">Horário</span></span>
+  <span class="loc tx" data-i18n="loc">Piso superior do Mercado da Póvoa de Santo Adrião</span>
+</div></div>
+
+<header class="nav" data-nav><div class="wrap">
+  <a href="#top" class="logo" aria-label="Abilito Restaurante — início"><img src="img/logo.svg" alt="Abilito Restaurante"></a>
+  <nav class="menu" aria-label="Secções">
+    <a href="#ementa" class="tx" data-i18n="nMenu">Ementa</a>
+    <a href="#horario" class="tx" data-i18n="nHours">Horário</a>
+    <a href="#chegar" class="tx" data-i18n="nFind">Como chegar</a>
+  </nav>
+  <div class="right">
+    <div class="lang" role="group" aria-label="Idioma / Language"><button data-lang="pt" aria-pressed="true">PT</button><button data-lang="en" aria-pressed="false">EN</button></div>
+    <button class="btn btn-invert tx" data-open-booking data-i18n="book">Reservar mesa</button>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kick tx" data-intro data-i18n="kick">Abilito Restaurante · Póvoa de Santo Adrião</div>
+      <h1 class="disp" data-intro-lines>
+        <span class="ln"><span class="tx" data-i18n="h1a">Grelhados</span></span>
+        <span class="ln"><span class="em tx" data-i18n="h1b">na brasa</span></span>
+      </h1>
+      <p class="sub tx" data-intro data-i18n="sub">No piso superior do Mercado da Póvoa de Santo Adrião. Almoço de segunda a sábado, jantar de quinta a sábado.</p>
+      <div class="actions" data-intro>
+        <button class="btn btn-invert tx" data-open-booking data-i18n="book">Reservar mesa</button>
+        <a class="btn btn-line tx" href="#ementa" data-i18n="seeMenu">Ver ementa</a>
+      </div>
+      <dl class="facts" data-intro>
+        <div><dt class="tx" data-i18n="fLunch">Almoço</dt><dd class="tx" data-i18n="fLunchD">Seg–Sáb</dd></div>
+        <div><dt class="tx" data-i18n="fDinner">Jantar</dt><dd class="tx" data-i18n="fDinnerD">Qui–Sáb</dd></div>
+        <div><dt class="tx" data-i18n="fWhere">Onde</dt><dd class="tx" data-i18n="fWhereD">Piso de cima</dd></div>
+      </dl>
+    </div>
+    <div class="photo">
+      <div class="frame" data-unveil><img src="https://images.unsplash.com/photo-1616252980327-ec70572e5df9?auto=format&fit=crop&w=1100&q=80" alt="Carne a grelhar sobre carvão" fetchpriority="high" data-parallax="6"></div>
+      <div class="marks" aria-hidden="true"><img src="img/bife.svg" alt="" style="filter:brightness(0) saturate(100%) invert(56%) sepia(76%) saturate(2400%) hue-rotate(345deg) brightness(101%)"></div>
+      <span class="tag tx" data-i18n="tag">Na brasa</span>
+    </div>
+  </div>
+</section>
+
+<section class="menu-sec" id="ementa">
+  <div class="wrap" data-tabs>
+    <div class="mhead">
+      <div><div class="kick reveal tx" data-i18n="mKick">Ementa</div><h2 class="h2 disp reveal tx" style="margin-top:12px" data-i18n="mTitle">Da grelha</h2></div>
+      <div class="tabs reveal" role="tablist" aria-label="Categorias">
+        <button role="tab" data-tab="grelhados" aria-selected="true" class="tx" data-i18n="cGrill">Grelhados</button>
+        <button role="tab" data-tab="peixe" aria-selected="false" tabindex="-1" class="tx" data-i18n="cFish">Peixe</button>
+        <button role="tab" data-tab="entradas" aria-selected="false" tabindex="-1" class="tx" data-i18n="cStart">Entradas</button>
+        <button role="tab" data-tab="sobremesas" aria-selected="false" tabindex="-1" class="tx" data-i18n="cDessert">Sobremesas</button>
+      </div>
+    </div>
+    <div class="mgrid">
+      <div class="mphoto reveal" id="mphoto">
+        <img class="on" data-for="grelhados" loading="lazy" src="https://images.unsplash.com/photo-1599458253959-5d2d95a60397?auto=format&fit=crop&w=1000&q=75" alt="Bifes a grelhar">
+        <img data-for="peixe" loading="lazy" src="https://images.unsplash.com/photo-1600699899970-b1c9fadd8f9e?auto=format&fit=crop&w=1000&q=75" alt="Peixe grelhado com salada">
+        <img data-for="entradas" loading="lazy" src="https://images.unsplash.com/photo-1558030137-a56c1b004fa3?auto=format&fit=crop&w=1000&q=75" alt="Grelha com brasas">
+        <img data-for="sobremesas" loading="lazy" src="https://images.unsplash.com/photo-1558540319-35836c870b28?auto=format&fit=crop&w=1000&q=75" alt="Grelha sobre o fogo">
+        <span class="lbl tx" id="mlbl" data-i18n="cGrill">Grelhados</span>
+      </div>
+      <div>
+        <div data-panel="grelhados" role="tabpanel">
+          <div class="dish"><h3 class="tx" data-i18n="d1">Picanha na brasa</h3><span class="pr">16,50<small>€</small></span><p class="tx" data-i18n="d1d">Arroz, feijão preto e farofa</p></div>
+          <div class="dish"><h3 class="tx" data-i18n="d2">Secretos de porco preto</h3><span class="pr">14,00<small>€</small></span><p class="tx" data-i18n="d2d">Batata frita caseira e salada</p></div>
+          <div class="dish"><h3 class="tx" data-i18n="d3">Entrecôte maturado</h3><span class="pr">19,50<small>€</small></span><p class="tx" data-i18n="d3d">Molho da casa e legumes salteados</p></div>
+          <div class="dish"><h3 class="tx" data-i18n="d4">Frango no churrasco</h3><span class="pr">9,50<small>€</small></span><p class="tx" data-i18n="d4d">Meio frango, piri-piri opcional</p></div>
+        </div>
+        <div data-panel="peixe" role="tabpanel" hidden>
+          <div class="dish"><h3 class="tx" data-i18n="d5">Bacalhau na brasa</h3><span class="pr">17,00<small>€</small></span><p class="tx" data-i18n="d5d">Batata a murro e grelos</p></div>
+          <div class="dish"><h3 class="tx" data-i18n="d6">Dourada grelhada</h3><span class="pr">15,00<small>€</small></span><p class="tx" data-i18n="d6d">Legumes cozidos</p></div>
+        </div>
+        <div data-panel="entradas" role="tabpanel" hidden>
+          <div class="dish"><h3 class="tx" data-i18n="d7">Pão, manteiga e azeitonas</h3><span class="pr">2,50<small>€</small></span></div>
+          <div class="dish"><h3 class="tx" data-i18n="d8">Chouriço assado</h3><span class="pr">6,50<small>€</small></span></div>
+          <div class="dish"><h3 class="tx" data-i18n="d9">Queijo de Azeitão</h3><span class="pr">7,00<small>€</small></span></div>
+        </div>
+        <div data-panel="sobremesas" role="tabpanel" hidden>
+          <div class="dish"><h3 class="tx" data-i18n="d10">Leite-creme queimado</h3><span class="pr">4,50<small>€</small></span></div>
+          <div class="dish"><h3 class="tx" data-i18n="d11">Mousse de chocolate</h3><span class="pr">4,00<small>€</small></span></div>
+          <div class="dish"><h3 class="tx" data-i18n="d12">Fruta da época</h3><span class="pr">3,50<small>€</small></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hours-sec" id="horario">
+  <div class="wrap">
+    <div class="kick reveal tx" data-i18n="hKick">Horário</div>
+    <h2 class="h2 disp reveal tx" style="margin-top:12px" data-i18n="hTitle">Almoço e jantar</h2>
+    <div class="hgrid">
+      <div class="services" data-stagger>
+        <div class="svc" id="svcLunch"><span class="nm tx" data-i18n="fLunch">Almoço</span><span class="tm">12:00–16:00</span><span class="dy tx" data-i18n="lunchDays">Segunda a sábado</span></div>
+        <div class="svc" id="svcDinner"><span class="nm tx" data-i18n="fDinner">Jantar</span><span class="tm">19:00–22:00</span><span class="dy tx" data-i18n="dinnerDays">Quinta a sábado</span></div>
+      </div>
+      <div class="reveal">
+        <div class="nowline"><span class="dot" data-status-dot></span><span data-status class="tx">Horário</span></div>
+        <table class="week" id="week">
+          <tr data-days="1"><td class="tx" data-i18n="mon">Segunda</td><td>12:00–16:00</td></tr>
+          <tr data-days="2"><td class="tx" data-i18n="tue">Terça</td><td>12:00–16:00</td></tr>
+          <tr data-days="3"><td class="tx" data-i18n="wed">Quarta</td><td>12:00–16:00</td></tr>
+          <tr data-days="4"><td class="tx" data-i18n="thu">Quinta</td><td>12:00–16:00 · 19:00–22:00</td></tr>
+          <tr data-days="5"><td class="tx" data-i18n="fri">Sexta</td><td>12:00–16:00 · 19:00–22:00</td></tr>
+          <tr data-days="6"><td class="tx" data-i18n="sat">Sábado</td><td>12:00–16:00 · 19:00–22:00</td></tr>
+          <tr data-days="0"><td class="tx" data-i18n="sun">Domingo</td><td class="tx" data-i18n="closed">Encerrado</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="find" id="chegar">
+  <img class="fish" src="img/peixe-a.svg" alt="" aria-hidden="true" style="filter:invert(1);opacity:.08">
+  <div class="wrap">
+    <div class="kick reveal tx" data-i18n="fKick">Como chegar</div>
+    <h2 class="h2 disp reveal tx" style="margin-top:12px" data-i18n="fTitle">Piso superior do mercado</h2>
+    <div class="fgrid">
+      <div>
+        <div class="steps" data-stagger>
+          <div class="step"><div><b class="tx" data-i18n="s1">Entre no mercado</b><span class="tx" data-i18n="s1d">Mercado da Póvoa de Santo Adrião.</span></div></div>
+          <div class="step"><div><b class="tx" data-i18n="s2">Suba ao piso de cima</b><span class="tx" data-i18n="s2d">O Abilito fica no piso superior.</span></div></div>
+          <div class="step"><div><b class="tx" data-i18n="s3">Não nos encontra?</b><span class="tx" data-i18n="s3d">Ligue-nos: +351 930 687 456.</span></div></div>
+        </div>
+        <div class="addr reveal"><b class="tx" data-i18n="loc">Piso superior do Mercado da Póvoa de Santo Adrião</b>2620-136 Póvoa de Santo Adrião</div>
+        <div class="fbtns reveal">
+          <a class="btn btn-invert tx" href="https://www.google.com/maps/search/?api=1&query=Abilito+Restaurante+P%C3%B3voa+de+Santo+Adri%C3%A3o" target="_blank" rel="noopener" data-i18n="maps">Abrir no Google Maps</a>
+          <a class="btn btn-line tx" href="tel:+351930687456" data-i18n="call">Ligar</a>
+        </div>
+      </div>
+      <div class="map reveal"><iframe title="Mapa — Abilito Restaurante" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=38.7962146,-9.1625671&z=17&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="book">
+  <img class="marks2" src="img/bife.svg" alt="" aria-hidden="true" style="filter:brightness(0) saturate(100%) invert(12%) sepia(30%) saturate(3000%) hue-rotate(335deg);opacity:.035">
+  <div class="wrap">
+    <h2 class="h2 disp reveal tx" data-i18n="bTitle">Reservar mesa</h2>
+    <p class="reveal tx" data-i18n="bSub">Escolha o dia, a hora e o número de pessoas. A confirmação chega por email.</p>
+    <button class="btn btn-primary reveal tx" data-open-booking data-i18n="book">Reservar mesa</button>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid2">
+      <a href="#top" class="logo"><img src="img/logo.svg" alt="Abilito Restaurante"></a>
+      <div><h4 class="tx" data-i18n="fWhere">Onde</h4><p class="tx" data-i18n="loc">Piso superior do Mercado da Póvoa de Santo Adrião</p><p>2620-136 Póvoa de Santo Adrião</p></div>
+      <div><h4 class="tx" data-i18n="contact">Contacto</h4><a href="tel:+351930687456">+351 930 687 456</a><a href="https://www.instagram.com/abilitorestaurante/" target="_blank" rel="noopener">Instagram ↗</a></div>
+      <div><h4 class="tx" data-i18n="info">Informação</h4><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener" class="tx" data-i18n="complaints">Livro de Reclamações</a><a href="#horario" class="tx" data-i18n="nHours">Horário</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Abilito Restaurante</span><span class="tx" data-i18n="proto">Protótipo — ementa, preços e fotografias ilustrativos</span></div>
+  </div>
+</footer>
+
+<div class="mbar"><button class="b1 tx" data-open-booking data-i18n="book">Reservar mesa</button><a href="tel:+351930687456" class="tx" data-i18n="call">Ligar</a></div>
+
+<dialog class="booking" id="booking" aria-labelledby="bk-title">
+  <div class="bhead"><b id="bk-title" class="tx" data-i18n="book">Reservar mesa</b><button id="bk-close" aria-label="Fechar">×</button></div>
+  <iframe id="bk-frame" title="Reserva de mesa — Abilito" data-id="hydra-ac6b75d1-7e89-4c3c-8b8b-677e8b0836ee"></iframe>
+</dialog>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="motion.js?v=5"></script>
+<script>
+(() => {
+  /* Real opening slots (lunch 12–16 Mon–Sat, dinner 19–22 Thu–Sat): precise status + highlight the live service */
+  const SLOTS = {0:[],1:[[720,960]],2:[[720,960]],3:[[720,960]],4:[[720,960],[1140,1320]],5:[[720,960],[1140,1320]],6:[[720,960],[1140,1320]]};
+  const fmt = m => String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+  const DN = {pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'], en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']};
+  const now = () => { const p = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()); const g=t=>p.find(x=>x.type===t).value; return {d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')), m:(+g('hour')%24)*60+ +g('minute')}; };
+  let lang = 'pt';
+  const status = () => {
+    const {d,m} = now(), en = lang==='en';
+    for (const [a,b] of SLOTS[d]) if (m>=a && m<b) return {open:true, svc: a>=1140?'dinner':'lunch', text: en ? `Open now · ${a>=1140?'dinner':'lunch'} until ${fmt(b)}` : `Aberto agora · ${a>=1140?'jantar':'almoço'} até às ${fmt(b)}`};
+    const later = SLOTS[d].find(([a]) => a > m);
+    if (later) return {open:false, text: en ? `Closed · ${later[0]>=1140?'dinner':'lunch'} today at ${fmt(later[0])}` : `Fechado · ${later[0]>=1140?'jantar':'almoço'} hoje às ${fmt(later[0])}`};
+    for (let i=1;i<8;i++){ const dd=(d+i)%7; if (SLOTS[dd].length){ const a=SLOTS[dd][0][0]; const day = i===1 ? (en?'tomorrow':'amanhã') : (en?'on '+DN.en[dd]:DN.pt[dd]); return {open:false, text: en ? `Closed · opens ${day} at ${fmt(a)}` : `Fechado · abre ${day} às ${fmt(a)}`}; } }
+    return {open:false,text:''};
+  };
+  const paint = () => {
+    const s = status();
+    document.querySelectorAll('[data-status]').forEach(e => e.textContent = s.text);
+    document.querySelectorAll('[data-status-dot]').forEach(e => e.classList.toggle('open', s.open));
+    document.getElementById('svcLunch').classList.toggle('now', s.svc==='lunch');
+    document.getElementById('svcDinner').classList.toggle('now', s.svc==='dinner');
+    const d = now().d; document.querySelectorAll('#week tr').forEach(tr => tr.classList.toggle('today', tr.dataset.days === String(d)));
+  };
+  window.__paintStatus = l => { lang = l; paint(); };
+  setTimeout(paint, 0); setInterval(paint, 60000);
+
+  /* Menu tabs swap the photo and its label */
+  document.querySelector('#ementa [data-tabs]').addEventListener('tabchange', e => {
+    document.querySelectorAll('#mphoto img').forEach(i => i.classList.toggle('on', i.dataset.for === e.detail));
+    const lbl = document.getElementById('mlbl'), btn = document.querySelector(`[data-tab="${e.detail}"]`);
+    lbl.dataset.i18n = btn.dataset.i18n; lbl.textContent = btn.textContent;
+  });
+
+  /* DISH reservation widget in a dialog (loads on first open, in the page language) */
+  const dlg = document.getElementById('booking'), fr = document.getElementById('bk-frame');
+  const widget = l => { const id = fr.dataset.id; const q = new URLSearchParams({eid:id,tagid:'hors-'+id,width:'100%',height:'500',lang:l,foregroundColor:'#2f0d0e',backgroundColor:'#ffffff',linkColor:'#501517',errorColor:'#a3201f',primaryButtonForegroundColor:'#ffffff',primaryButtonBackgroundColor:'#501517',secondaryButtonForegroundColor:'#501517',secondaryButtonBackgroundColor:'#ffffff'}); return `https://reservation.dish.co/widget/${id}?${q}`; };
+  document.querySelectorAll('[data-open-booking]').forEach(b => b.addEventListener('click', () => {
+    if (!fr.src || fr.dataset.lang !== lang) { fr.src = widget(lang); fr.dataset.lang = lang; }
+    dlg.showModal();
+  }));
+  document.getElementById('bk-close').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+  /* PT / EN */
+  const EN = {loc:"Upper floor of the Póvoa de Santo Adrião market",nMenu:"Menu",nHours:"Hours",nFind:"Getting here",book:"Book a table",kick:"Abilito Restaurante · Póvoa de Santo Adrião",h1a:"Charcoal",h1b:"grill",sub:"On the upper floor of the Póvoa de Santo Adrião market. Lunch Monday to Saturday, dinner Thursday to Saturday.",seeMenu:"See the menu",fLunch:"Lunch",fLunchD:"Mon–Sat",fDinner:"Dinner",fDinnerD:"Thu–Sat",fWhere:"Where",fWhereD:"Upstairs",tag:"Charcoal grill",mKick:"Menu",mTitle:"From the grill",cGrill:"Grill",cFish:"Fish",cStart:"Starters",cDessert:"Desserts",d1:"Charcoal-grilled picanha",d1d:"Rice, black beans and farofa",d2:"Black pork “secretos”",d2d:"Homemade fries and salad",d3:"Aged entrecôte",d3d:"House sauce and sautéed vegetables",d4:"Grilled chicken",d4d:"Half chicken, optional piri-piri",d5:"Grilled cod",d5d:"Crushed potatoes and turnip greens",d6:"Grilled sea bream",d6d:"Steamed vegetables",d7:"Bread, butter & olives",d8:"Flame-grilled chouriço",d9:"Azeitão cheese",d10:"Portuguese crème brûlée",d11:"Chocolate mousse",d12:"Seasonal fruit",hKick:"Hours",hTitle:"Lunch and dinner",lunchDays:"Monday to Saturday",dinnerDays:"Thursday to Saturday",mon:"Monday",tue:"Tuesday",wed:"Wednesday",thu:"Thursday",fri:"Friday",sat:"Saturday",sun:"Sunday",closed:"Closed",fKick:"Getting here",fTitle:"Upper floor of the market",s1:"Go into the market",s1d:"Mercado da Póvoa de Santo Adrião.",s2:"Go upstairs",s2d:"Abilito is on the upper floor.",s3:"Can’t find us?",s3d:"Call us: +351 930 687 456.",maps:"Open in Google Maps",call:"Call",bTitle:"Book a table",bSub:"Pick the day, time and party size. Confirmation arrives by email.",contact:"Contact",info:"Information",complaints:"Complaints book",proto:"Prototype — illustrative menu, prices and photos"};
+  const PT = {}; document.querySelectorAll('[data-i18n]').forEach(e => { if (!(e.dataset.i18n in PT)) PT[e.dataset.i18n] = e.textContent; });
+  const set = l => {
+    document.body.classList.add('swap');
+    setTimeout(() => {
+      const T = l === 'en' ? EN : PT;
+      document.querySelectorAll('[data-i18n]').forEach(e => { const v = T[e.dataset.i18n]; if (v) e.textContent = v; });
+      document.documentElement.lang = l === 'en' ? 'en' : 'pt-PT';
+      document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
+      document.querySelector('h1').setAttribute('aria-label', T.h1a + ' ' + T.h1b);
+      window.__paintStatus(l);
+      document.body.classList.remove('swap');
+      try { localStorage.setItem('abilito-lang', l); } catch (e) {}
+    }, 200);
+  };
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => set(b.dataset.lang)));
+  document.querySelector('h1').setAttribute('aria-label', PT.h1a + ' ' + PT.h1b);
+  try { if (localStorage.getItem('abilito-lang') === 'en') set('en'); } catch (e) {}
+})();
+</script>
+</body>
+</html>
